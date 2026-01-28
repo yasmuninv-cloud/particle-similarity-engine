@@ -1,0 +1,12 @@
+# Ignore PyTorch model files
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# MacOS system file
+.DS_Store
